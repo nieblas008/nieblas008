@@ -6,12 +6,12 @@ export default function CafeFooter({ lang }: { lang: Lang }) {
   const t = COPY[lang].footer;
   return (
     <footer className="cafe-footer">
-      <div className="brand">Nicole&apos;s Café</div>
+      <div className="brand">Ashley&apos;s Café</div>
       <div className="moto">{t.moto}</div>
 
       <div className="f-grid lang-fade" key={lang + '-footer'}>
         <div className="f-brand-col">
-          <div className="brand">Nicole&apos;s Café</div>
+          <div className="brand">Ashley&apos;s Café</div>
           <div className="moto">{t.moto}</div>
         </div>
         <div>

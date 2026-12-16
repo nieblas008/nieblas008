@@ -13,7 +13,15 @@ import Contact from './components/Contact';
 import CafeFooter from './components/CafeFooter';
 import FAB from './components/FAB';
 
-export default function NicolesApp() {
+/*
+ * Hey Ashley! If you're reading this, you found the easter egg. ☕
+ *
+ * This café is named after you. Every great software engineer starts
+ * exactly like this: opening up someone else's code just to see how
+ * it works. Stay curious, break things, fix them, and keep building.
+ * Someday the code people go digging through will be yours.
+ */
+export default function AshleysApp() {
   const [lang, setLang] = useState<Lang>('en');
   return (
     <div className="cafe-wrap">

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { DM_Serif_Display, Manrope, JetBrains_Mono } from 'next/font/google';
-import './nicoles-cafe.css';
+import './ashleys-cafe.css';
 
 const dmSerif = DM_Serif_Display({
   weight: '400',
@@ -23,17 +23,17 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nicole's Café · East Austin",
+  title: "Ashley's Café · East Austin",
   description:
     "A neighborhood café and kitchen on East 6th Street — hand-poured coffee and honest food, since 2019.",
   openGraph: {
-    title: "Nicole's Café · East Austin",
+    title: "Ashley's Café · East Austin",
     description: "Hand-poured coffee and honest food on East 6th Street, Austin TX.",
     type: 'website',
   },
 };
 
-export default function NicolesCafeLayout({
+export default function AshleysCafeLayout({
   children,
 }: {
   children: React.ReactNode;

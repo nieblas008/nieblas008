@@ -34,7 +34,7 @@ export async function proxy(request: NextRequest) {
   if (
     pathname.startsWith('/_next') ||
     pathname.startsWith('/admin') ||
-    pathname.startsWith('/nicoles-cafe') ||
+    pathname.startsWith('/ashleys-cafe') ||
     pathname.startsWith('/the-forge') ||
     pathname.startsWith('/vessel-and-vine') ||
     pathname.includes('/api/') ||

@@ -23,7 +23,7 @@ export default function Nav({ lang, setLang }: NavProps) {
     <nav className={`nav${scrolled ? ' scrolled' : ''}`}>
       <div className="nav-inner">
         <div className="brand">
-          Nicole&apos;s<span className="brand-dot" aria-hidden="true" />Café
+          Ashley&apos;s<span className="brand-dot" aria-hidden="true" />Café
         </div>
         <div className="nav-links">
           <a href="#menu">{t.menu}</a>
