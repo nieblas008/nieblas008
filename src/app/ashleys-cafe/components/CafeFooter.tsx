@@ -44,6 +44,14 @@ export default function CafeFooter({ lang }: { lang: Lang }) {
       <div className="f-copy">
         <span>{t.rights}</span>
         <span className="f-built">{t.built}</span>
+        <a
+          href="https://github.com/nieblas008/nieblas008"
+          target="_blank"
+          rel="noreferrer"
+          style={{ opacity: 0.35, fontSize: 11, fontFamily: 'monospace', textDecoration: 'none' }}
+        >
+          brewed from commit 128ab3e
+        </a>
       </div>
     </footer>
   );
